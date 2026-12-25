@@ -1,12 +1,32 @@
 {
  "entries": [
   {
+   "sha": "a60129d90b10",
+   "repo": "acreetionos-code.github.io",
+   "message": "chore(feed): regenerate changelog-feed.json [bot]",
+   "date": "2026-12-25",
+   "author": "github-actions",
+   "url": "https://github.com/AcreetionOS-Code/acreetionos-code.github.io/commit/a60129d90b10c501b6f55edde4b9b09173aca329",
+   "category": "system",
+   "source": "GitHub"
+  },
+  {
    "sha": "ec94fbd245ad",
    "repo": "acreetionos-code.github.io",
    "message": "chore(feed): regenerate changelog-feed.json [bot]",
    "date": "2026-12-25",
    "author": "github-actions",
    "url": "https://github.com/AcreetionOS-Code/acreetionos-code.github.io/commit/ec94fbd245ad5b58f3e4e0bcece55798629374c0",
+   "category": "system",
+   "source": "GitHub"
+  },
+  {
+   "sha": "4fd014dcb3f3",
+   "repo": "acreetionos_website",
+   "message": "Daily newsletter 2026-12-25",
+   "date": "2026-12-25",
+   "author": "AcreetionOS Bot",
+   "url": "https://github.com/spivanatalie64/acreetionos_website/commit/4fd014dcb3f304baa4285cccb0a01054849be830",
    "category": "system",
    "source": "GitHub"
   },
@@ -81,6 +101,16 @@
    "source": "GitHub"
   },
   {
+   "sha": "beb43d5797bd",
+   "repo": "acreetionos_website",
+   "message": "intelligence sync: newsletter + wiki guides 2026-12-24-0604",
+   "date": "2026-12-24",
+   "author": "github-actions",
+   "url": "https://github.com/spivanatalie64/acreetionos_website/commit/beb43d5797bd71f89a882179ba79d149d995f7aa",
+   "category": "system",
+   "source": "GitHub"
+  },
+  {
    "sha": "ce6f67f5eddd",
    "repo": "aiden",
    "message": "gitmount: autosave",
@@ -108,16 +138,6 @@
    "author": "Natalie",
    "url": "https://github.com/spivanatalie64/aiden/commit/470b42f168a016ed31f74af50691b381215f0c53",
    "category": "edition",
-   "source": "GitHub"
-  },
-  {
-   "sha": "beb43d5797bd",
-   "repo": "acreetionos_website",
-   "message": "intelligence sync: newsletter + wiki guides 2026-12-24-0604",
-   "date": "2026-12-24",
-   "author": "github-actions",
-   "url": "https://github.com/spivanatalie64/acreetionos_website/commit/beb43d5797bd71f89a882179ba79d149d995f7aa",
-   "category": "system",
    "source": "GitHub"
   },
   {
@@ -151,22 +171,22 @@
    "source": "GitHub"
   },
   {
-   "sha": "e6c28e106395",
-   "repo": "acreetionos-code.github.io",
-   "message": "fix(feed): rebase before push in regen workflow (first run push rejected: remote moved during run)",
-   "date": "2026-12-23",
-   "author": "Natalie Cole-Clift",
-   "url": "https://github.com/AcreetionOS-Code/acreetionos-code.github.io/commit/e6c28e106395bb8833967ea74f1b4c93b9b9181f",
-   "category": "system",
-   "source": "GitHub"
-  },
-  {
    "sha": "47adc78b1c0a",
    "repo": "acreetionos-muffin",
    "message": "debian/control: Depend on xwayland",
    "date": "2026-12-23",
    "author": "Michael Webster",
    "url": "https://github.com/AcreetionOS-Code/acreetionos-muffin/commit/47adc78b1c0a9ba12e958af6df85ff9a34f13719",
+   "category": "system",
+   "source": "GitHub"
+  },
+  {
+   "sha": "58a73c61674b",
+   "repo": "acreetionos_website",
+   "message": "intelligence sync: newsletter + wiki guides 2026-12-23-0007",
+   "date": "2026-12-23",
+   "author": "github-actions",
+   "url": "https://github.com/spivanatalie64/acreetionos_website/commit/58a73c61674be8e440ebd8e0ff5d47d87103eafc",
    "category": "system",
    "source": "GitHub"
   },
@@ -207,16 +227,6 @@
    "date": "2026-12-23",
    "author": "Natalie Cole-Clift",
    "url": "https://github.com/spivanatalie64/fluorite/commit/ddc6dd8493b5cf4b770b6ed98a830de80d61d062",
-   "category": "system",
-   "source": "GitHub"
-  },
-  {
-   "sha": "58a73c61674b",
-   "repo": "acreetionos_website",
-   "message": "intelligence sync: newsletter + wiki guides 2026-12-23-0007",
-   "date": "2026-12-23",
-   "author": "github-actions",
-   "url": "https://github.com/spivanatalie64/acreetionos_website/commit/58a73c61674be8e440ebd8e0ff5d47d87103eafc",
    "category": "system",
    "source": "GitHub"
   },
@@ -627,16 +637,6 @@
    "date": "2026-12-16",
    "author": "AcreetionOS Bot",
    "url": "https://github.com/spivanatalie64/acreetionos-website/commit/7f03ca213a23b55e05dcdc6dc49d99aea9a096e1",
-   "category": "system",
-   "source": "GitHub"
-  },
-  {
-   "sha": "2abdd9043d33",
-   "repo": "acreetionos_website",
-   "message": "intelligence sync: newsletter + wiki guides 2026-12-15-0006",
-   "date": "2026-12-15",
-   "author": "github-actions",
-   "url": "https://github.com/spivanatalie64/acreetionos_website/commit/2abdd9043d3378e6cd322d72d3de519ffeaff5d2",
    "category": "system",
    "source": "GitHub"
   },
@@ -1172,5 +1172,5 @@
   }
  ],
  "count": 117,
- "updated": "2026-12-25T06:27:06.555875+00:00"
+ "updated": "2026-12-25T18:50:37.465696+00:00"
 }
